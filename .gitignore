@@ -1,0 +1,4 @@
+# OS and Editor generated files
+.vscode/
+.DS_Store
+error_log
